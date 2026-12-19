@@ -14,6 +14,7 @@ Ideal para resolver rapidamente situações recorrentes sem estourar o limite de
 3. Oscilação de tensão e queima de eletrodomésticos (PID)
 4. Aumento repentino na fatura, faturamento por média e erro de leitura
 5. Corte indevido (sexta-feira/fim de semana/sem aviso) e recusa de troca de titularidade por dívida de antigo inquilino
+   
 Passo a passo para ativar:
 • Opção A (Via Link Direto — se a sua IA tiver acesso à internet):
 Abra um chat novo no ChatGPT, Claude ou Gemini e envie a seguinte mensagem:"Leia o conteúdo deste link raw e assuma exatamente o papel e as regras descritas nele para iniciar o meu atendimento: https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPOSITORIO/main/llms-full.txt"
