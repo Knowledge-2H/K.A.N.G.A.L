@@ -1,4 +1,4 @@
-⚡ Assistente Regulatório e Defesa do Consumidor de Energia (Macapá / AP)
+⚡ **Assistente Regulatório e Defesa do Consumidor de Energia (Macapá / AP)**
 
 Base de conhecimento aberta, estruturada em Markdown puro (llms-full.txt) e lastreada em normas oficiais da ANEEL, Anatel, ABNT, CDC e jurisprudência, projetada para ser lida por qualquer Inteligência Artificial (ChatGPT, Claude, Gemini, etc.) e auxiliar cidadãos de Macapá e do Estado do Amapá na fiscalização e abertura de reclamações contra a concessionária CEA Equatorial.
 
