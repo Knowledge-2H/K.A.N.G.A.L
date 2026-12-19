@@ -18,7 +18,7 @@ Ideal para resolver rapidamente situações recorrentes sem estourar o limite de
 Passo a passo para ativar:
 
 • Opção A (Via Link Direto — se a sua IA tiver acesso à internet):
-Abra um chat novo no ChatGPT, Claude ou Gemini e envie a seguinte mensagem:"Leia o conteúdo deste link raw e assuma exatamente o papel e as regras descritas nele para iniciar o meu atendimento: https://raw.githubusercontent.com/SEU-USUARIO/SEU-REPOSITORIO/main/llms-full.txt"
+Abra um chat novo no ChatGPT, Claude ou Gemini e envie a seguinte mensagem:"Leia o conteúdo deste link raw e assuma exatamente o papel e as regras descritas nele para iniciar o meu atendimento: https://raw.githubusercontent.com/Knowledge-2H/K.A.N.G.A.L/refs/heads/main/llms-full.txt"
 
 • Opção B (Via Upload / Celular — funciona 100% das vezes):
 	1. Clique no arquivo llms-full.txt acima e baixe-o (ou copie todo o texto).
